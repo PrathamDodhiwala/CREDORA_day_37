@@ -1,0 +1,13 @@
+metric,value
+accounts,1200.0
+outstanding_inr,730046979.65
+ead_inr,849249944.6720419
+weighted_pd,0.09627635791822246
+weighted_lgd,0.5871741089180524
+expected_loss_inr,47799300.01581909
+el_over_ead,0.05628413674407471
+selected_ecl_inr,52927999.63058296
+scenario_weighted_ecl_inr,62722742.1551808
+delinquency_account_rate,0.25166666666666665
+90plus_dpd_rate,0.04833333333333333
+high_risk_ead_share,0.07544882208579877

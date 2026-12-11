@@ -1,0 +1,91 @@
+scenario,risk_grade,accounts,ead_inr
+Base,A,126,81008561.3226894
+Base,AA,12,3908065.127984899
+Base,B,166,103949407.55934262
+Base,BB,376,296889012.2445852
+Base,BBB,432,299419990.43550444
+Base,C,1,126599.13
+Base,CC,2,980389.73
+Base,CCC,27,14990058.384493526
+Base,Default,58,47977860.737441815
+Slowdown,A,101,65867684.921738856
+Slowdown,AA,6,1883174.2403477735
+Slowdown,B,215,141461310.4700377
+Slowdown,BB,413,328647757.6355807
+Slowdown,BBB,346,226743116.4896351
+Slowdown,C,1,545342.4
+Slowdown,CC,2,1279781.1754777604
+Slowdown,CCC,57,34717317.47178225
+Slowdown,Default,59,48104459.86744181
+Recession,A,36,18163544.33917254
+Recession,AA,1,213749.09500345774
+Recession,B,318,248352215.69665545
+Recession,BB,392,302338849.81249875
+Recession,BBB,218,141680611.36865294
+Recession,C,2,980389.73
+Recession,CC,27,15223803.868243527
+Recession,CCC,147,92063937.70507726
+Recession,Default,59,49083844.53816277
+Income decline,A,75,43403875.57809233
+Income decline,AA,3,1130812.8584020343
+Income decline,B,261,186072054.5040434
+Income decline,BB,417,323447272.9012879
+Income decline,BBB,285,188706088.32565075
+Income decline,C,1,545342.4
+Income decline,CC,12,8277562.798647384
+Income decline,CCC,87,49562475.4384764
+Income decline,Default,59,48104459.86744181
+Corporate revenue decline,A,87,54967331.33640034
+Corporate revenue decline,AA,4,1508662.0103477736
+Corporate revenue decline,B,238,156522293.4043168
+Corporate revenue decline,BB,426,342510925.56315774
+Corporate revenue decline,BBB,302,195056365.12645072
+Corporate revenue decline,C,1,545342.4
+Corporate revenue decline,CC,9,6900034.953010127
+Corporate revenue decline,CCC,74,43134530.01091667
+Corporate revenue decline,Default,59,48104459.86744181
+Interest increase,A,106,68588651.3871513
+Interest increase,AA,7,2065818.0903477736
+Interest increase,B,215,138244182.17095923
+Interest increase,BB,410,327317960.89434206
+Interest increase,BBB,352,234153721.8801227
+Interest increase,C,1,126599.13
+Interest increase,CC,3,1825123.5754777603
+Interest increase,CCC,48,28950026.806199305
+Interest increase,Default,58,47977860.737441815
+Collateral decline,A,126,81008561.3226894
+Collateral decline,AA,12,3908065.127984899
+Collateral decline,B,166,103949407.55934262
+Collateral decline,BB,376,296889012.2445852
+Collateral decline,BBB,432,299419990.43550444
+Collateral decline,C,1,126599.13
+Collateral decline,CC,2,980389.73
+Collateral decline,CCC,27,14990058.384493526
+Collateral decline,Default,58,47977860.737441815
+Recovery deterioration,A,126,81008561.3226894
+Recovery deterioration,AA,12,3908065.127984899
+Recovery deterioration,B,166,103949407.55934262
+Recovery deterioration,BB,376,296889012.2445852
+Recovery deterioration,BBB,432,299419990.43550444
+Recovery deterioration,C,1,126599.13
+Recovery deterioration,CC,2,980389.73
+Recovery deterioration,CCC,27,14990058.384493526
+Recovery deterioration,Default,58,47977860.737441815
+Utilisation increase,A,114,77210740.84221727
+Utilisation increase,AA,9,3617729.1959290034
+Utilisation increase,B,187,119405047.4462336
+Utilisation increase,BB,394,329673668.32337964
+Utilisation increase,BBB,395,281136419.06366456
+Utilisation increase,C,1,126599.13
+Utilisation increase,CC,2,980389.73
+Utilisation increase,CCC,40,23179007.698527
+Utilisation increase,Default,58,49923110.18031752
+Combined adverse,A,20,8927845.040772473
+Combined adverse,AA,1,213749.09500345774
+Combined adverse,B,357,302348095.56423616
+Combined adverse,BB,354,255996379.08931848
+Combined adverse,BBB,159,108199110.41138315
+Combined adverse,C,2,1354692.6244777602
+Combined adverse,CC,57,35760285.4476394
+Combined adverse,CCC,190,121857502.62712018
+Combined adverse,Default,60,50595051.710317515

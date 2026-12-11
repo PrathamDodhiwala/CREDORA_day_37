@@ -1,0 +1,11 @@
+grade,lower_inclusive,upper_exclusive,note
+AAA,0.0,0.001,Internal illustrative
+AA,0.001,0.003,Internal illustrative
+A,0.003,0.01,Internal illustrative
+BBB,0.01,0.03,Internal illustrative
+BB,0.03,0.07,Internal illustrative
+B,0.07,0.15,Internal illustrative
+CCC,0.15,0.3,Internal illustrative
+CC,0.3,0.6,Internal illustrative
+C,0.6,1.0,Internal illustrative
+Default,1.0,1.0,PD exactly 1

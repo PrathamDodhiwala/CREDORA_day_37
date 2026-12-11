@@ -1,0 +1,2 @@
+# Verification
+Workbook has 21 sheets and 26,459 formula cells. Five aggregate reconciliation formulas evaluated by artifact_tool against Python reference; no cached formula error cells found (0). Independent CSV checks: lifetime loan sum maximum residual 1.16415321827e-10 INR; migration row sums maximum residual 0; corporate balance sheet max residual 0 lakh. No desktop Excel test or full cell-by-cell independent test. 55 acceptance cases pending; no ML evaluation.

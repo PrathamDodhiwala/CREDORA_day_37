@@ -1,0 +1,13 @@
+# Financial references (reviewed 6 December 2026)
+- RBI, Commercial Banks – Asset Classification, Provisioning and Income Recognition Directions, 27 April 2026, effective 1 April 2027: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13400
+- RBI, AIFI ECL directions: https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=4752
+- RBI, NBFC Financial Statements: Presentation and Disclosures Directions, 2025, as updated: https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12945
+- RBI, Commercial Banks Capital Charge for Credit Risk – Standardised Approach, effective 1 April 2027: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13399
+- BIS Basel Framework, CRE (credit risk, including IRB parameters): https://www.bis.org/committees/bcbs/basel-framework/standard/cre.htm
+- IFRS Foundation, IFRS 9 Financial Instruments: https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/ (standard reference; full text not independently retrieved)
+- ICAI, Predicting the Unpredictable: Credit Loss Provisioning under Ind AS 109: https://cajournal.icai.org/article-details/predicting-the-unpredictable-credit-loss-provisioning-under-ind-as-109
+- UCI Statlog German Credit, 1,000 records, CC BY 4.0: https://archive.ics.uci.edu/dataset/144/statlog-german-credit-data
+- UCI Default of Credit Card Clients, 30,000 Taiwanese clients, April–September 2005 histories, next-month default, CC BY 4.0: https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients
+- Home Credit Default Risk competition: https://www.kaggle.com/competitions/home-credit-default-risk (competition conditions, access and redistribution not verified)
+- LendingClub historical data: availability, license and redistribution not verified; not used.
+- Prior project files: Day 35 historical_financials.csv, Day 36 master_budget.csv and expected_scenario_results.csv.
